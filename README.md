@@ -12,9 +12,9 @@ Overview
 Progression by Edition
 
 Year	Theme / App Concept	What Improved
-2023	Dirham			First mobile flow in Figma; kept unedited to show baseline spacing, typography, and card hierarchy
-2024	ELLO			Cleaner spacing, reusable components, and clearer navigation
-2026	Palmora	(Team Winner)	Polished interactive flow and cohesive visual system
+• 2023	Dirham			First mobile flow in Figma; kept unedited to show baseline spacing, typography, and card hierarchy
+• 2024	ELLO			Cleaner spacing, reusable components, and clearer navigation
+• 2026	Palmora	(Team Winner)	Polished interactive flow and cohesive visual system
 
 
 Folder Contents
